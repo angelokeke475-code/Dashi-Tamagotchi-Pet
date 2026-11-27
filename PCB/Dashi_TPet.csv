@@ -1,0 +1,5 @@
+"Reference","Qty","Value","DNP","Exclude from BOM","Exclude from Board","Exclude from Simulation","Exclude from Position Files","Footprint","Datasheet"
+"BT1","1","Battery_Cell","","","","","${EXCLUDE_FROM_POS_FILES}","Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",""
+"J1","1","TFT Display","","","","","${EXCLUDE_FROM_POS_FILES}","tft:LCD-TH_L56.5-W34.0_1-8INCH-LCD-MODULE",""
+"SW4,SW5,SW6","3","SW_Push","","","","","${EXCLUDE_FROM_POS_FILES}","Button_Switch_THT:SW_PUSH_6mm_H7.3mm",""
+"U1","1","XIAO-ESP32-C3-SMD","","","","","${EXCLUDE_FROM_POS_FILES}","Imported Parts:XIAO-ESP32-C3-SMD",""
