@@ -27,10 +27,10 @@ This is a very weird project. I wanted to create this pet because I have a huge 
 | EEMB 3.7V 401730 LiPo Battery 150mAh Rechargeable 1.25mm 2Pin Connector |7.99| [https://a.co/d/07HrGTW0](https://a.co/d/07DnZbhk) |
 | 20 Sets Mini Micro JST-PH 2.0mm 2 Pin Male Connector with 10cm Silicone Wire Cables and Female Socket JST PH 2.0 Connector Kit | 6.99 |[ https://a.co/d/0h0Rc6CK](https://a.co/d/0cTGhp9f) |
 | 800PCS M3 Screws Kit | 7.99 | https://a.co/d/02INDkjV |
-| 1.8 Inch TFT LCD Screen Display Module for Arduino, 128x160 ST7735 3.3V SPI Interface 8Pin RGB Color Panel LCD Display| 7.96 | [https://a.co/d/08CN1aGD](https://a.co/d/03WwP82g) |
-| Seeed Studio XIAO ESP32C3 | 7.92 | [https://a.co/d/08CN1aGD](https://a.co/d/0bKixgP1) |
-| 100PCS M3x3x4mm Heat Set Inserts Kit with 2PCS M3 Heatset Adapters | 4.79 | [https://a.co/d/08CN1aGD](https://a.co/d/00SKHFQB) |
-| 250PCS 10 Values 6x6mm Tactile Push Button Switch Assortment Kit 4 Pins Micro Momentary Tact Pushbutton Switches Set | 8.49 | [https://a.co/d/08CN1aGD](https://a.co/d/04b0P1TA) |
+| 1.8 Inch TFT LCD Screen Display Module for Arduino, 128x160 ST7735 3.3V SPI Interface 8Pin RGB Color Panel LCD Display| 7.96 | https://a.co/d/03WwP82g |
+| Seeed Studio XIAO ESP32C3 | 7.92 | https://a.co/d/0bKixgP1 |
+| 100PCS M3x3x4mm Heat Set Inserts Kit with 2PCS M3 Heatset Adapters | 4.79 | https://a.co/d/00SKHFQB |
+| 250PCS 10 Values 6x6mm Tactile Push Button Switch Assortment Kit 4 Pins Micro Momentary Tact Pushbutton Switches Set | 8.49 | https://a.co/d/04b0P1TA |
 
 (This BOM is subject to change- I probably will get cheaper parts and update it)
 
