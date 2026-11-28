@@ -31,6 +31,7 @@ This is a very weird project. I wanted to create this pet because I have a huge 
 | Seeed Studio XIAO ESP32C3 | 7.92 | https://a.co/d/0bKixgP1 |
 | 100PCS M3x3x4mm Heat Set Inserts Kit with 2PCS M3 Heatset Adapters | 4.79 | https://a.co/d/00SKHFQB |
 | 250PCS 10 Values 6x6mm Tactile Push Button Switch Assortment Kit 4 Pins Micro Momentary Tact Pushbutton Switches Set | 8.49 | https://a.co/d/04b0P1TA |
+| Dashi PCB | Varies | Based on provider |
 
 (This BOM is subject to change- I probably will get cheaper parts and update it)
 
